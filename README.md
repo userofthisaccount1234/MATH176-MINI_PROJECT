@@ -2,7 +2,13 @@
 
 MATH 176 Numerical Analysis I mini project, DMPCS, University of the Philippines Mindanao. 
 
-Authors: Nerba Rain Badaran, Gheanah Kym Restajo, Alexandra Rabadon, Erica Visca
+Authors: MATH176 Group-16
+
+Group 16 Members:
+- Badaran, Nerba Rain
+- Rabadon, Alexandra
+- Restajo, GheanahKym
+- Visca, Erica
 
 Compresses a grayscale brain MRI image with PCA (equivalent to a truncated SVD of the mean-centered image) and with an 8x8 block DCT (a simplified JPEG), then compares their MSE at the same storage. It also finds the break-even k, the largest k for which PCA still uses less space than the original image.
 

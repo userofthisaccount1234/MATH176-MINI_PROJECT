@@ -1,6 +1,8 @@
 # Principal Component Analysis as a Truncated Singular Value Decomposition for MRI Compression: A Comparison with the Discrete Cosine Transform
 
-MATH 176 Numerical Analysis I mini project, DMPCS, University of the Philippines Mindanao. Authors: Nerba Rain Badaran, Gheanah Kym Restajo, Alexandra Rabadon, Erica Visca
+MATH 176 Numerical Analysis I mini project, DMPCS, University of the Philippines Mindanao. 
+
+Authors: Nerba Rain Badaran, Gheanah Kym Restajo, Alexandra Rabadon, Erica Visca
 
 Compresses a grayscale brain MRI image with PCA (equivalent to a truncated SVD of the mean-centered image) and with an 8x8 block DCT (a simplified JPEG), then compares their MSE at the same storage. It also finds the break-even k, the largest k for which PCA still uses less space than the original image.
 

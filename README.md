@@ -7,6 +7,7 @@ Compresses a grayscale brain MRI image with PCA (equivalent to a truncated SVD o
 Files
 - huntington.m: Full script for the Huntington's disease image (442 x 442)
 - dementia.m:	Full script for the posterior cortical atrophy image (1578 x 1249)
+- Images of Dementia and Huntingman
 
 How to run
 - Check the imread path at the top of each script and change it to where the image is on your computer.
